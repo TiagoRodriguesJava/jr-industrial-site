@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --primary:#9bd7a0;
+}
+.button-primary{ @apply rounded-2xl px-4 py-2 font-medium text-white; background: var(--primary); }
+.button-outline{ @apply rounded-2xl px-4 py-2 font-medium border; }
+.badge-primary{ @apply px-2 py-1 rounded-xl text-sm; background-color: rgb(155 215 160 / 0.2); }
+.icon-primary{ color: var(--primary); }
